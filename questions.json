@@ -1,0 +1,114 @@
+{
+  "products": [
+    "Su",
+    "Sut",
+    "Ayran",
+    "Yogurt",
+    "Krema",
+    "Meyve suyu",
+    "Sos",
+    "Surup",
+    "Bitkisel yag",
+    "Madeni yag",
+    "Kimyasal urun",
+    "Diger"
+  ],
+  "consistency": [
+    "Su gibi akiskan",
+    "Hafif koyu",
+    "Koyu",
+    "Cok koyu veya macunumsu",
+    "Bilmiyorum"
+  ],
+  "sensitivity": [
+    "Hassas degil",
+    "Kopurmeye yatkin",
+    "Dokusu bozulabilir",
+    "Taneler ezilmemeli",
+    "Kesme kuvvetinden zarar gorebilir",
+    "Bilmiyorum"
+  ],
+  "solids": [
+    "Yok",
+    "Kucuk ve yumusak parcalar",
+    "Buyuk ve hassas parcalar",
+    "Sert veya asindirici parcalar",
+    "Bilmiyorum"
+  ],
+  "destination": [
+    "Yakin bir tanka",
+    "Uzak bir hatta",
+    "Daha yuksek bir tanka veya kata",
+    "Dolum makinesine",
+    "Proses ekipmanina",
+    "Tank bosaltma uygulamasina",
+    "Bilmiyorum"
+  ],
+  "line_type": [
+    "Kisa ve duz",
+    "Orta uzunlukta",
+    "Uzun ve cok dirsekli",
+    "Kot farki var",
+    "Bilmiyorum"
+  ],
+  "cip_same_pump": [
+    "Evet",
+    "Hayir",
+    "Bilmiyorum"
+  ],
+  "application": [
+    "Genel transfer",
+    "Dolum",
+    "Dozajlama",
+    "Tank bosaltma",
+    "CIP return",
+    "Urun geri kazanimi",
+    "Evaporasyon",
+    "Kendinden emme gereken uygulama",
+    "Bilmiyorum"
+  ],
+  "capacity": [
+    "0 - 1 m3/h",
+    "1 - 5 m3/h",
+    "5 - 20 m3/h",
+    "20 - 50 m3/h",
+    "50 m3/h uzeri",
+    "Bilmiyorum"
+  ],
+  "sector": [
+    "Gida ve icecek",
+    "Ilac veya kozmetik",
+    "Endustriyel",
+    "Marine",
+    "Aseptik proses",
+    "Bilmiyorum"
+  ],
+  "suction_condition": [
+    "Pompa dolu bir tankin altinda olacak",
+    "Pompa urunu tanktan yukari dogru emecek",
+    "Emis hatti uzun",
+    "Emis hattinda hava kalabilir",
+    "Bilmiyorum"
+  ],
+  "flow_variation": [
+    "Debi genellikle sabit kalacak",
+    "Debi zaman zaman degisecek",
+    "Debi surekli degisecek",
+    "Hassas ve sabit debi gerekli",
+    "Bilmiyorum"
+  ],
+  "dry_run_risk": [
+    "Pompa her zaman urunle dolu olacak",
+    "Tank bazen tamamen bosalabilir",
+    "Pompa kisa sure bos calisabilir",
+    "Kuru calisma riski yuksek",
+    "Bilmiyorum"
+  ],
+  "backflow_risk": [
+    "Hat durdugunda geri akis olmaz",
+    "Urun geri akabilir",
+    "Ust seviyedeki tanktan geri akis olabilir",
+    "Kontaminasyon riski nedeniyle geri akis kesinlikle onlenmeli",
+    "Bilmiyorum"
+  ]
+}

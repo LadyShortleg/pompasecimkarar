@@ -1,0 +1,60 @@
+{
+  "positive_displacement": {
+    "pump_keys": [
+      "twin_screw",
+      "rotary_lobe",
+      "circumferential_piston",
+      "gear",
+      "three_screw"
+    ],
+    "warnings": [
+      "Pozitif deplasman pompada cikis vanasi kisilarak debi kontrol edilmemelidir.",
+      "Debi kontrolu tercihen pompa hizi veya frekans inverteri ile yapilmalidir.",
+      "Hat uzerinde bypass, emniyet valfi veya uygun basinc korumasi degerlendirilmelidir.",
+      "Kapali vana durumunda basinc hizla yukselebilir."
+    ]
+  },
+  "centrifugal": {
+    "pump_keys": [
+      "centrifugal"
+    ],
+    "warnings": [
+      "Santrifuj pompa geri akisi mekanik olarak engellemez.",
+      "Geri akis riski varsa uygun check valve kullanimi degerlendirilmelidir.",
+      "Standart santrifuj pompalar genellikle kendinden emişli degildir.",
+      "Pompa emisi ve pompada hava kalmasi ayrica kontrol edilmelidir."
+    ]
+  },
+  "dry_run": {
+    "trigger_answers": [
+      "Tank bazen tamamen bosalabilir",
+      "Pompa kisa sure bos calisabilir",
+      "Kuru calisma riski yuksek"
+    ],
+    "warnings": [
+      "Kuru calismayi onlemek icin seviye sensoru veya otomasyon kilidi kullanilmalidir.",
+      "Pompanin izin verilen kuru calisma suresi model bazinda dogrulanmalidir.",
+      "Standart hijyenik pompalarda kuru calisma mekanik salmastraya zarar verebilir."
+    ]
+  },
+  "cip": {
+    "trigger_answer": "Evet",
+    "warnings": [
+      "Ayni pompa urun ve CIP sivisini tasiyabilir ancak CIP debisi ve pompa hizi ayrica kontrol edilmelidir.",
+      "CIP akis hizi, hat capi ve temizlik gereksinimine gore dogrulanmalidir.",
+      "Pompanin urun calisma noktasi CIP calisma noktasi ile ayni olmayabilir."
+    ]
+  },
+  "backflow": {
+    "trigger_answers": [
+      "Urun geri akabilir",
+      "Ust seviyedeki tanktan geri akis olabilir",
+      "Kontaminasyon riski nedeniyle geri akis kesinlikle onlenmeli"
+    ],
+    "warnings": [
+      "Hat durdugunda geri akis ihtimali bulunuyor.",
+      "Check valve, hijyenik non-return valve veya proses izolasyon senaryosu degerlendirilmelidir.",
+      "Geri akis kontaminasyon riski olusturuyorsa vana yerlesimi ve CIP kapsami kontrol edilmelidir."
+    ]
+  }
+}

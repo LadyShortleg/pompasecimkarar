@@ -1,0 +1,310 @@
+{
+  "consistency": {
+    "Su gibi akiskan": {
+      "centrifugal": 30,
+      "circumferential_piston": 15
+    },
+    "Hafif koyu": {
+      "centrifugal": 10,
+      "twin_screw": 15,
+      "rotary_lobe": 15,
+      "circumferential_piston": 10
+    },
+    "Koyu": {
+      "twin_screw": 25,
+      "rotary_lobe": 30
+    },
+    "Cok koyu veya macunumsu": {
+      "twin_screw": 30,
+      "rotary_lobe": 35,
+      "centrifugal": -30
+    }
+  },
+  "sensitivity": {
+    "Hassas degil": {
+      "centrifugal": 10
+    },
+    "Kopurmeye yatkin": {
+      "twin_screw": 15,
+      "rotary_lobe": 20,
+      "centrifugal": -10
+    },
+    "Dokusu bozulabilir": {
+      "twin_screw": 20,
+      "rotary_lobe": 30,
+      "centrifugal": -20
+    },
+    "Taneler ezilmemeli": {
+      "rotary_lobe": 35,
+      "twin_screw": 20,
+      "centrifugal": -30
+    },
+    "Kesme kuvvetinden zarar gorebilir": {
+      "rotary_lobe": 35,
+      "twin_screw": 25,
+      "centrifugal": -30
+    }
+  },
+  "solids": {
+    "Yok": {
+      "centrifugal": 10
+    },
+    "Kucuk ve yumusak parcalar": {
+      "rotary_lobe": 20,
+      "twin_screw": 15
+    },
+    "Buyuk ve hassas parcalar": {
+      "rotary_lobe": 35,
+      "twin_screw": 20,
+      "centrifugal": -30
+    },
+    "Sert veya asindirici parcalar": {
+      "rotary_lobe": 10,
+      "centrifugal": -20
+    }
+  },
+  "destination": {
+    "Yakin bir tanka": {
+      "centrifugal": 15
+    },
+    "Uzak bir hatta": {
+      "circumferential_piston": 15,
+      "twin_screw": 10
+    },
+    "Daha yuksek bir tanka veya kata": {
+      "circumferential_piston": 20,
+      "twin_screw": 15
+    },
+    "Dolum makinesine": {
+      "gear": 35
+    },
+    "Proses ekipmanina": {
+      "centrifugal": 10,
+      "twin_screw": 10
+    },
+    "Tank bosaltma uygulamasina": {
+      "twin_screw": 35,
+      "rotary_lobe": 20
+    }
+  },
+  "line_type": {
+    "Kisa ve duz": {
+      "centrifugal": 15
+    },
+    "Orta uzunlukta": {
+      "centrifugal": 5,
+      "circumferential_piston": 10
+    },
+    "Uzun ve cok dirsekli": {
+      "circumferential_piston": 20,
+      "twin_screw": 15
+    },
+    "Kot farki var": {
+      "circumferential_piston": 20,
+      "twin_screw": 15
+    }
+  },
+  "cip_same_pump": {
+    "Evet": {
+      "twin_screw": 40,
+      "centrifugal": 5
+    },
+    "Hayir": {
+      "centrifugal": 5,
+      "rotary_lobe": 5
+    }
+  },
+  "application": {
+    "Genel transfer": {
+      "centrifugal": 30
+    },
+    "Dolum": {
+      "gear": 35
+    },
+    "Dozajlama": {
+      "gear": 40
+    },
+    "Tank bosaltma": {
+      "twin_screw": 35,
+      "rotary_lobe": 15
+    },
+    "CIP return": {
+      "centrifugal": 25,
+      "twin_screw": 25
+    },
+    "Urun geri kazanimi": {
+      "twin_screw": 25
+    },
+    "Evaporasyon": {
+      "centrifugal": 20
+    },
+    "Kendinden emme gereken uygulama": {
+      "twin_screw": 25
+    }
+  },
+  "capacity": {
+    "0 - 1 m3/h": {
+      "gear": 35
+    },
+    "1 - 5 m3/h": {
+      "gear": 15,
+      "rotary_lobe": 10
+    },
+    "5 - 20 m3/h": {
+      "centrifugal": 10,
+      "rotary_lobe": 10,
+      "twin_screw": 10
+    },
+    "20 - 50 m3/h": {
+      "centrifugal": 20,
+      "twin_screw": 15
+    },
+    "50 m3/h uzeri": {
+      "centrifugal": 30,
+      "twin_screw": 15
+    }
+  },
+  "sector": {
+    "Gida ve icecek": {
+      "centrifugal": 10,
+      "twin_screw": 10,
+      "rotary_lobe": 10,
+      "circumferential_piston": 10,
+      "gear": 5
+    },
+    "Ilac veya kozmetik": {
+      "rotary_lobe": 15,
+      "circumferential_piston": 15,
+      "twin_screw": 10
+    },
+    "Endustriyel": {
+      "three_screw": 15
+    },
+    "Marine": {
+      "three_screw": 50
+    },
+    "Aseptik proses": {
+      "circumferential_piston": 30,
+      "twin_screw": 15
+    }
+  },
+  "product": {
+    "Su": {
+      "centrifugal": 25
+    },
+    "Sut": {
+      "centrifugal": 20
+    },
+    "Ayran": {
+      "centrifugal": 10,
+      "rotary_lobe": 10
+    },
+    "Yogurt": {
+      "rotary_lobe": 30,
+      "twin_screw": 20
+    },
+    "Krema": {
+      "rotary_lobe": 25,
+      "twin_screw": 20
+    },
+    "Meyve suyu": {
+      "centrifugal": 15,
+      "rotary_lobe": 10
+    },
+    "Sos": {
+      "rotary_lobe": 30,
+      "twin_screw": 20
+    },
+    "Surup": {
+      "rotary_lobe": 25,
+      "twin_screw": 25
+    },
+    "Bitkisel yag": {
+      "rotary_lobe": 15,
+      "three_screw": 10
+    },
+    "Madeni yag": {
+      "three_screw": 40
+    },
+    "Kimyasal urun": {
+      "three_screw": 15
+    }
+  },
+  "suction_condition": {
+    "Pompa dolu bir tankin altinda olacak": {
+      "centrifugal": 15
+    },
+    "Pompa urunu tanktan yukari dogru emecek": {
+      "twin_screw": 30,
+      "rotary_lobe": 20,
+      "centrifugal": -20
+    },
+    "Emis hatti uzun": {
+      "twin_screw": 25,
+      "rotary_lobe": 15,
+      "centrifugal": -10
+    },
+    "Emis hattinda hava kalabilir": {
+      "twin_screw": 25,
+      "rotary_lobe": 15,
+      "centrifugal": -15
+    }
+  },
+  "flow_variation": {
+    "Debi genellikle sabit kalacak": {
+      "centrifugal": 10,
+      "rotary_lobe": 5,
+      "twin_screw": 5
+    },
+    "Debi zaman zaman degisecek": {
+      "centrifugal": 5,
+      "rotary_lobe": 10,
+      "twin_screw": 10
+    },
+    "Debi surekli degisecek": {
+      "twin_screw": 20,
+      "rotary_lobe": 15
+    },
+    "Hassas ve sabit debi gerekli": {
+      "gear": 35,
+      "rotary_lobe": 15,
+      "twin_screw": 15
+    }
+  },
+  "dry_run_risk": {
+    "Pompa her zaman urunle dolu olacak": {
+      "centrifugal": 5
+    },
+    "Tank bazen tamamen bosalabilir": {
+      "twin_screw": 15,
+      "centrifugal": -10
+    },
+    "Pompa kisa sure bos calisabilir": {
+      "twin_screw": 15,
+      "centrifugal": -15,
+      "rotary_lobe": -5
+    },
+    "Kuru calisma riski yuksek": {
+      "centrifugal": -25,
+      "rotary_lobe": -15,
+      "twin_screw": 5
+    }
+  },
+  "backflow_risk": {
+    "Hat durdugunda geri akis olmaz": {
+      "centrifugal": 5
+    },
+    "Urun geri akabilir": {
+      "rotary_lobe": 5,
+      "twin_screw": 5
+    },
+    "Ust seviyedeki tanktan geri akis olabilir": {
+      "rotary_lobe": 5,
+      "twin_screw": 5
+    },
+    "Kontaminasyon riski nedeniyle geri akis kesinlikle onlenmeli": {
+      "rotary_lobe": 5,
+      "twin_screw": 5
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "centrifugal_vs_pd": {
+    "title": "Neden santrifuj yerine pozitif deplasman pompa?",
+    "customer_concern": "Pompa pompadir, neden daha pahali olan gerekli?",
+    "technical_points": [
+      "Santrifuj pompa dusuk viskoziteli ve genel transfer uygulamalarinda avantajlidir.",
+      "Pozitif deplasman pompa viskoz urunlerde daha stabil debi saglar.",
+      "Rotary lobe ve twin screw pompalar dusuk shear ile urun yapisinin korunmasina yardimci olur.",
+      "Uzun hat, emme ihtiyaci ve yuksek sistem direncinde PD pompa avantajli olabilir."
+    ],
+    "closing_sentence": "Yanlis pompa ilk yatirimda ucuz gorunebilir; dogru pompa proses boyunca ekonomiktir."
+  },
+  "product_protection": {
+    "title": "Bu pompa urunu parcalar mi?",
+    "technical_points": [
+      "Pozitif deplasman pompalar uygun hizda dusuk shear ile calisabilir.",
+      "Rotary lobe ve twin screw pompalar hassas urun yapisini korumaya yonelik kullanilir.",
+      "Gercek shear etkisi pompa tipi kadar hiz, bosluk, urun ozelligi ve calisma noktasina da baglidir."
+    ]
+  },
+  "motor_stock_alternative": {
+    "title": "Stoktaki daha buyuk motor kullanilabilir mi?",
+    "technical_points": [
+      "Daha buyuk motorun kullanilmasi ancak pompa, inverter, elektrik altyapisi ve mekanik tasarim uygun ise degerlendirilir.",
+      "Frekans inverteri motor hizini kontrol eder ancak motor gucu seciminin yerini tutmaz.",
+      "Motor gucu, pompanin gereken mil gucu ve emniyet payina gore teknik ekip tarafindan onaylanmalidir."
+    ],
+    "warning": "Sadece stok eritmek amaciyla motor gucu degistirilmemelidir."
+  }
+}

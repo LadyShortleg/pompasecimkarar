@@ -1,0 +1,22 @@
+{
+  "Yogurt": {
+    "default_processes": [
+      "Hammadde kabul",
+      "Depolama",
+      "Standardizasyon",
+      "Karistirma",
+      "Homojenizasyon",
+      "Pastorizasyon",
+      "Fermentasyon",
+      "Dolum",
+      "CIP",
+      "Soguk depo"
+    ],
+    "characteristics": {
+      "hygiene": "high",
+      "heat_treatment": true,
+      "fermentation": true,
+      "cold_chain": true
+    }
+  }
+}

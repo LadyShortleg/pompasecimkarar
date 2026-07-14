@@ -1,0 +1,89 @@
+{
+  "centrifugal": {
+    "name": "Hijyenik Santrifuj Pompa",
+    "examples": [
+      "Alfa Laval LKH",
+      "Alfa Laval SolidC"
+    ],
+    "description": "Dusuk viskoziteli urunlerde, genel transfer ve yuksek debi uygulamalarinda tercih edilir.",
+    "strengths": [
+      "Yuksek enerji verimi",
+      "Kolay bakim",
+      "Hijyenik tasarim",
+      "Yuksek debi",
+      "Dusuk toplam sahip olma maliyeti"
+    ]
+  },
+  "twin_screw": {
+    "name": "Twin Screw Pompa",
+    "examples": [
+      "Alfa Laval Twin Screw"
+    ],
+    "description": "Farkli viskozitelerde urun transferi ve CIP gorevini ayni pompa ile yapabilir.",
+    "strengths": [
+      "Urun ve CIP ayni pompa ile tasinabilir",
+      "Genis viskozite araligi",
+      "Dusuk pulsasyon",
+      "Dusuk shear",
+      "Iyi emme performansi",
+      "Tank bosaltmaya uygunluk"
+    ]
+  },
+  "rotary_lobe": {
+    "name": "Rotary Lobe Pompa",
+    "examples": [
+      "Alfa Laval OptiLobe",
+      "Alfa Laval SRU"
+    ],
+    "description": "Hassas, viskoz veya partikullu urunlerin dusuk shear ile tasinmasi icin uygundur.",
+    "strengths": [
+      "Hassas urun tasima",
+      "Dusuk shear",
+      "Partikul tasima",
+      "Moduler tasarim",
+      "Kolay servis"
+    ]
+  },
+  "circumferential_piston": {
+    "name": "Circumferential Piston Pompa",
+    "examples": [
+      "Alfa Laval DuraCirc"
+    ],
+    "description": "Dusuk viskoziteli urunlerde yuksek volumetrik verim ve orta-yuksek proses direnci icin uygundur.",
+    "strengths": [
+      "Yuksek volumetrik verim",
+      "Hijyenik tasarim",
+      "CIP uyumlulugu",
+      "Kolay bakim",
+      "Aseptik secenek"
+    ]
+  },
+  "gear": {
+    "name": "Gear Pompa",
+    "examples": [
+      "Alfa Laval M Gear"
+    ],
+    "description": "Dusuk debili dolum, dozajlama ve numune alma uygulamalarinda hassas cikti saglar.",
+    "strengths": [
+      "Hassas dozaj",
+      "Dusuk debi",
+      "Tahmin edilebilir cikti",
+      "Dolum makinelerine entegrasyon",
+      "Kolay bakim"
+    ]
+  },
+  "three_screw": {
+    "name": "Three-Screw Pompa",
+    "examples": [
+      "Alfa Laval 3S",
+      "Alfa Laval ALP"
+    ],
+    "description": "Yaglayici, kimyasal olarak inert ve endustriyel sivilar icin uygundur.",
+    "strengths": [
+      "Dusuk bakim",
+      "Yag ve yakit transferi",
+      "Marine uygulamalar",
+      "Guvenilir surekli calisma"
+    ]
+  }
+}
